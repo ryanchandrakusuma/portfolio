@@ -1,3 +1,13 @@
+<div align="center">
+
+# 👋 Hi, you've visited my old portfolio
+
+### For my most recent portfolio, please visit **[ryanchandrakusuma.github.io](https://ryanchandrakusuma.github.io/)**
+
+</div>
+
+---
+
 # Portfolio
 All about the things that I've worked on in my free time.
 
